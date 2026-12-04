@@ -19,7 +19,6 @@
     const DIST_DIR = join(__dirname, "..", "public", "dist");
     const BUNDLE_FILE = join(DIST_DIR, "bundle.min.js");
     const MAP_FILE = join(DIST_DIR, "bundle.min.js.map");
-    const MAX_TIMEOUT = 10000;
 
 // module
 
@@ -138,7 +137,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should replace plugin placeholders in table page", () => {
 
@@ -154,7 +153,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should replace plugin placeholders in front app", () => {
 
@@ -164,7 +163,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should return front app sourcemap", () => {
 
@@ -174,7 +173,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should return table names", () => {
 
@@ -184,7 +183,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should add a table and emit table.added", () => {
 
@@ -222,7 +221,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject getting an unknown table", () => {
 
@@ -236,7 +235,7 @@ describe("mediator", () => {
 
         }, NotFoundError);
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should update a table", () => {
 
@@ -276,7 +275,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject updating an unknown table", () => {
 
@@ -290,7 +289,7 @@ describe("mediator", () => {
 
         }, NotFoundError);
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should delete a table and emit table.deleted", () => {
 
@@ -326,7 +325,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject deleting an unknown table", () => {
 
@@ -340,7 +339,7 @@ describe("mediator", () => {
 
         }, NotFoundError);
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should execute an EMPTY command", () => {
 
@@ -350,7 +349,7 @@ describe("mediator", () => {
             }
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should execute a PLUGIN command", () => {
 
@@ -362,7 +361,7 @@ describe("mediator", () => {
             }
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject an unknown action type", () => {
 
@@ -376,7 +375,7 @@ describe("mediator", () => {
 
         }, NotFoundError);
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject an unknown plugin name", () => {
 
@@ -392,7 +391,7 @@ describe("mediator", () => {
 
         }, NotFoundError);
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject a plugin listed but not found", () => {
 
@@ -415,7 +414,7 @@ describe("mediator", () => {
 
         }, NotFoundError);
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject an unknown operationId", () => {
 
@@ -431,7 +430,7 @@ describe("mediator", () => {
 
         }, NotFoundError);
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject an operationId that is not a method", () => {
 
@@ -447,7 +446,7 @@ describe("mediator", () => {
 
         }, Error);
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject when the plugin method fails", () => {
 
@@ -476,6 +475,6 @@ describe("mediator", () => {
             "message": "plugin failed"
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
 });
